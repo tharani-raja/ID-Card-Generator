@@ -1,0 +1,157 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #01011e;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Main heading */
+h1 {
+  color: white;
+}
+
+/* Form heading */
+h1:first-child {
+  text-align: center;
+  font-size: 60px;
+  margin: 40px 0 20px;
+}
+
+/* Input fields */
+input[type="text"] {
+  display: inline-block;
+  width: 378px;
+  height: 40px;
+  padding: 8px;
+  margin: 6px 0;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+/* Labels */
+label {
+  display: inline-block;
+  width: 190px;
+  color: white;
+  font-size: 20px;
+}
+
+/* Company details form layout */
+.company-form {
+  width: 55%;
+  margin-left: 16%;
+}
+
+/* Photo input */
+input[type="file"] {
+  color: rgb(122, 62, 62);
+  margin: 10px;
+  font-size: 16px;
+}
+
+/* Reset button */
+button {
+  width: 75%;
+  height: 52px;
+  margin-top: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.601);
+  border-radius: 7px;
+  background-color: #d0d0d0;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Company preview card */
+.company-card {
+  position: absolute;
+  top: 285px;
+  right: 3.2%;
+  width: 28%;
+  min-height: 445px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: white;
+  text-align: center;
+  box-shadow: 0 4px 12px #555;
+}
+
+/* Card header */
+.company-card-header {
+  padding: 18px 10px 14px;
+  color: white;
+  background: #0b2345;
+}
+
+.company-card-header h2 {
+  margin: 0 0 8px;
+  font-size: 30px;
+}
+
+.company-card-header p {
+  margin: 0;
+  font-size: 18px;
+}
+
+/* Card details */
+.company-card-body {
+  padding: 25px 18px;
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.company-card-body p {
+  margin: 15px 0;
+}
+
+/* Yellow footer */
+.company-card-footer {
+  height: 70px;
+  background: #f4c400;
+}
+
+#footer{
+  direction: flex;
+  align-items: flex-end ;
+}
+/* Responsive design */
+@media (max-width: 900px) {
+  h1:first-child {
+    font-size: 36px;
+  }
+
+  .company-form {
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  label {
+    width: 35%;
+    font-size: 16px;
+  }
+
+  input[type="text"] {
+    width: 60%;
+  }
+
+  button {
+    width: 95%;
+  }
+
+  .company-card {
+    position: static;
+    width: 90%;
+    margin: 30px auto;
+  }
+}
+
